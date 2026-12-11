@@ -1,0 +1,16 @@
+{
+  "name": "ecore",
+  "version": "1.0.0",
+  "description": "Official eCore extension: B2B contact and company search, verified emails and direct dials, email validation, bulk enrichment and job-change checks.",
+  "mcpServers": {
+    "ecore": {
+      "type": "http",
+      "url": "https://backend.ecoreservice.com/api/v1/mcp",
+      "oauth": {
+        "enabled": true
+      },
+      "timeout": 120000
+    }
+  },
+  "contextFileName": "GEMINI.md"
+}
