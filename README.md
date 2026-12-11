@@ -7,7 +7,7 @@ Publisher: eCore Services LLC
 ## Install
 
 ```bash
-gemini extensions install https://github.com/eCoreService/ecore-gemini-extension
+gemini extensions install https://github.com/eCore-Services-LLC/ecore-gemini-extension
 ```
 
 Then start Gemini CLI and sign in:
